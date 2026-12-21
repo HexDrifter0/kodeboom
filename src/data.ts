@@ -73,8 +73,9 @@ export const LANGS: Lang[] = [
     runs: 'En tu navegador: una terminal y Git de verdad, sin instalar nada.', build: 'Tu primer repo en GitHub.', why: 'Lo usa cualquier programador, todos los días.',
   },
   {
-    id: 'go', name: 'Go', short: 'Go', track: 'app', tier: 5, round: 4, status: 'planned',
-    runs: 'Instalas Go y VS Code. Gratis.', build: 'Un servidor web pequeño.', why: 'Servidores rápidos y herramientas de la nube.',
+    id: 'go', name: 'Go', short: 'Go', track: 'browser', tier: 5, round: 0, status: 'live', url: 'https://kodeboom-go.pages.dev/',
+    runs: 'En tu navegador, con los errores del compilador de Go de verdad.', build: 'La tienda del héroe: structs, slices y errores.', why: 'Servidores rápidos y herramientas de la nube.',
+    note: 'La primera vez descarga bastante. Después va de caché.',
   },
   {
     id: 'java', name: 'Java', short: 'Jv', track: 'app', tier: 5, round: 5, status: 'planned',
