@@ -78,8 +78,9 @@ export const LANGS: Lang[] = [
     note: 'La primera vez descarga bastante. Después va de caché.',
   },
   {
-    id: 'java', name: 'Java', short: 'Jv', track: 'app', tier: 5, round: 5, status: 'planned',
-    runs: 'Instalas el JDK y VS Code o IntelliJ Community. Gratis.', build: 'Un juego de cartas por consola.', why: 'Empresas, Android y Minecraft.',
+    id: 'java', name: 'Java', short: 'Jv', track: 'browser', tier: 5, round: 0, status: 'live', url: 'https://kodeboom-java.pages.dev/',
+    runs: 'En tu navegador, con javac de verdad avisando de cada error.', build: 'La tienda del héroe: clases, listas y excepciones.', why: 'Empresas, Android y Minecraft.',
+    note: 'La primera vez descarga bastante. Después va de caché.',
   },
   {
     id: 'csharp', name: 'C#', short: 'C#', track: 'app', tier: 5, round: 5, status: 'planned',
