@@ -56,7 +56,7 @@ const pt: HubPack = {
     kotlin: { why: "Apps Android modernos.", runs: "No seu navegador. O servidor oficial do Kotlin (JetBrains) compila.", build: "A loja do herói: data class, listas e nulls.", note: "Seu código é enviado ao kotlinlang.org para compilar. Só o código." },
     arduino: { why: "Eletrônica: luzes, sensores, robôs.", runs: "No seu navegador, com uma placa Uno simulada. Sem comprar nada.", build: "Um semáforo e um SOS em Morse com LEDs.", note: "Seu sketch é compilado no Wokwi (hexi.wokwi.com). Só o código." },
     c: { why: "Entender como a máquina funciona por dentro.", runs: "No seu navegador. GCC de verdade compila no Compiler Explorer.", build: "A loja do herói com structs, ponteiros e malloc.", note: "Seu código é enviado ao godbolt.org para compilar e rodar. Só o código." },
-    cpp: { why: 'Motores de jogos e programas que voam.', runs: 'Compilador (g++ ou clang++) e VS Code. Grátis.', build: 'Um jogo 2D com uma biblioteca simples.' },
+    cpp: { why: "Motores de jogos e programas que voam.", runs: "No seu navegador. g++ de verdade compila no Compiler Explorer.", build: "A loja do herói com classes, vetores e exceções.", note: "Seu código é enviado ao godbolt.org para compilar e rodar. Só o código." },
     rust: { why: 'A velocidade do C++ sem os buracos de memória.', runs: 'Instale Rust com rustup e VS Code. Grátis.', build: 'Uma ferramenta de terminal segura e rápida.' },
   },
 };
