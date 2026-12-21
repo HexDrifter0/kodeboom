@@ -56,7 +56,7 @@ export const LANGS: Lang[] = [
     runs: 'En tu navegador con SQLite hecho WebAssembly.', build: 'La base de datos de una tienda.', why: 'Preguntarle cosas a los datos.',
   },
   {
-    id: 'lua', name: 'Lua', short: 'Lua', track: 'browser', tier: 3, round: 2, status: 'next',
+    id: 'lua', name: 'Lua', short: 'Lua', track: 'browser', tier: 3, round: 0, status: 'live', url: 'https://kodeboom-lua.pages.dev/',
     runs: 'En tu navegador con Lua hecho WebAssembly.', build: 'Un mod sencillo para un juego.', why: 'Mods de juegos: Roblox, WoW, Neovim.',
   },
   {
