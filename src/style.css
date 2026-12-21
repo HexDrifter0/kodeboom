@@ -180,7 +180,8 @@ a { color: inherit; }
   .mascot { width: 220px; }
   .bubble { left: auto; right: 4%; top: 0; }
   .nav { display: none; }
-  #theme-host { margin-left: auto; }
+  .pickers { margin-left: auto; }
+  .theme-btn { padding: 8px 10px; }
   .tier-cols { grid-template-columns: 1fr; }
   .filters { position: static; }
   .roadmap[data-track='all'] .col:empty { display: none; }
@@ -193,3 +194,4 @@ a { color: inherit; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+@media (max-width: 420px) { .brand-name { display: none; } }

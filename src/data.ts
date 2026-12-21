@@ -47,7 +47,7 @@ export const LANGS: Lang[] = [
     runs: 'En tu navegador, aislado en un Web Worker. Sin instalar nada.', build: 'Boom Clicker, un mini juego.', why: 'El lenguaje de la web. Botones, juegos, apps.',
   },
   {
-    id: 'python', name: 'Python', short: 'Py', track: 'browser', tier: 2, round: 1, status: 'next',
+    id: 'python', name: 'Python', short: 'Py', track: 'browser', tier: 2, round: 0, status: 'live', url: 'https://kodeboom-py.pages.dev/',
     runs: 'En tu navegador con Pyodide (Python hecho WebAssembly).', build: 'Un bot de texto con memoria.', why: 'Scripts, datos, IA y ciberseguridad.',
     note: 'La primera vez descarga unos 10 MB. Después va de caché.',
   },

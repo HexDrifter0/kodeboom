@@ -3,8 +3,32 @@ import '@fontsource/space-grotesk/400.css';
 import '@fontsource/space-grotesk/700.css';
 import './theme.css';
 import './style.css';
-import { LANGS, TIERS, visible, statusLabel, type Filters, type Lang } from './data';
+import { LANGS, TIERS, visible, type Filters, type Lang } from './data';
 import { applyTheme, mountThemePicker, readChoice } from './theme';
+import { applyMeta, currentLocale, fill, mountLangPicker } from './i18n';
+import { PACKS } from './locales';
+
+const LOC = currentLocale();
+const P = PACKS[LOC];
+const U = P.ui;
+const tierName = (n: number) => P.tiers[n].name;
+const tierBlurb = (n: number) => P.tiers[n].blurb;
+const L = (l: Lang) => ({ ...l, ...P.langs[l.id], name: P.langs[l.id]?.name ?? l.name });
+const stLabel = (l: Lang) => (l.status === 'live' ? U.live : l.status === 'next' ? U.next : fill(U.round, { n: l.round }));
+const where = (l: Lang) => (l.track === 'browser' ? U.browser : U.app);
+// append ?lang= to links into course sites so the choice travels across domains
+const withLang = (url: string) => { const u = new URL(url); u.searchParams.set('lang', LOC); return u.toString(); };
+
+function translateStatic() {
+  const ui = U as unknown as Record<string, string>;
+  document.querySelectorAll<HTMLElement>('[data-i18n]').forEach((e) => { const v = ui[e.dataset.i18n!]; if (typeof v === 'string') e.textContent = v; });
+  document.querySelectorAll<HTMLElement>('[data-i18n-aria]').forEach((e) => { const v = ui[e.dataset.i18nAria!]; if (v) e.setAttribute('aria-label', v); });
+  document.querySelectorAll<HTMLElement>('[data-i18n-alt]').forEach((e) => { const v = ui[e.dataset.i18nAlt!]; if (v) e.setAttribute('alt', v); });
+  $('#bubble').textContent = P.mascot[0];
+  $<HTMLAnchorElement>('#cta-js').href = withLang('https://kodeboom-js.pages.dev/');
+  applyMeta(LOC, 'https://kodeboom.pages.dev/', P.meta);
+  document.documentElement.removeAttribute('data-i18n-wait');
+}
 
 const $ = <T extends HTMLElement>(s: string) => document.querySelector(s) as T;
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string) => {
@@ -26,18 +50,19 @@ function animate(update: () => void) {
 }
 
 // ---------- roadmap ----------
-function nodeFor(l: Lang): HTMLLIElement {
+function nodeFor(l0: Lang): HTMLLIElement {
+  const l = L(l0);
   const li = el('li', `lang lang-${l.track} st-${l.status}`);
   li.style.setProperty('view-transition-name', `lang-${l.id}`);
   const b = el('button', 'lang-btn');
   b.type = 'button';
-  b.setAttribute('aria-label', `${l.name}. ${l.track === 'browser' ? 'En el navegador' : 'Con app externa'}. ${statusLabel(l)}`);
+  b.setAttribute('aria-label', fill(U.levelAria, { name: l.name, where: where(l).replace(/^\S+\s/, ''), status: stLabel(l) }));
   const badge = el('span', 'lang-badge', l.short);
   const txt = el('span', 'lang-txt');
   txt.append(el('span', 'lang-name', l.name), el('span', 'lang-why', l.why));
-  const st = el('span', `lang-st`, statusLabel(l));
+  const st = el('span', `lang-st`, stLabel(l));
   b.append(badge, txt, st);
-  b.addEventListener('click', () => openDrawer(l));
+  b.addEventListener('click', () => openDrawer(l0));
   li.append(b);
   return li;
 }
@@ -54,12 +79,12 @@ function render() {
     const row = el('li', 'tier-row');
     row.style.setProperty('view-transition-name', `tier-${t.n}`);
     const head = el('div', 'tier-head');
-    head.append(el('span', 'tier-emoji', t.emoji), el('span', 'tier-n', `Nivel ${t.n}`), el('span', 'tier-name', t.name), el('span', 'tier-blurb', t.blurb));
+    head.append(el('span', 'tier-emoji', t.emoji), el('span', 'tier-n', fill(U.level, { n: t.n })), el('span', 'tier-name', tierName(t.n)), el('span', 'tier-blurb', tierBlurb(t.n)));
     const cols = el('div', 'tier-cols');
     const left = el('ul', 'col col-browser');
     const right = el('ul', 'col col-app');
-    left.setAttribute('aria-label', `${t.name}: en el navegador`);
-    right.setAttribute('aria-label', `${t.name}: con app externa`);
+    left.setAttribute('aria-label', fill(U.colBrowser, { tier: tierName(t.n) }));
+    right.setAttribute('aria-label', fill(U.colApp, { tier: tierName(t.n) }));
     langs.filter((l) => l.track === 'browser').forEach((l) => left.append(nodeFor(l)));
     langs.filter((l) => l.track === 'app').forEach((l) => right.append(nodeFor(l)));
     if (F.track !== 'app') cols.append(left);
@@ -69,7 +94,7 @@ function render() {
   }
   list.replaceChildren(...rows);
   $('#empty').hidden = shown > 0;
-  $('#count').textContent = `${shown} ${shown === 1 ? 'lenguaje' : 'lenguajes'}`;
+  $('#count').textContent = fill(shown === 1 ? U.count1 : U.countN, { n: shown });
 }
 
 function setupFilters() {
@@ -82,7 +107,7 @@ function setupFilters() {
     });
   });
   const tc = $('#tier-chips');
-  const all = el('button', 'chip tier-chip', 'Todos');
+  const all = el('button', 'chip tier-chip', U.allTiers);
   all.setAttribute('aria-pressed', 'true');
   all.addEventListener('click', () => {
     F.tiers.clear();
@@ -93,8 +118,8 @@ function setupFilters() {
   for (const t of TIERS) {
     const c = el('button', 'chip tier-chip');
     c.dataset.tier = String(t.n);
-    c.append(el('span', 'tc-emoji', t.emoji), document.createTextNode(` ${t.n} · ${t.name}`));
-    c.title = t.blurb;
+    c.append(el('span', 'tc-emoji', t.emoji), document.createTextNode(` ${t.n} · ${tierName(t.n)}`));
+    c.title = tierBlurb(t.n);
     c.setAttribute('aria-pressed', 'false');
     c.addEventListener('click', () => {
       if (F.tiers.has(t.n)) F.tiers.delete(t.n);
@@ -117,24 +142,25 @@ function syncTierChips() {
 }
 
 // ---------- drawer ----------
-function openDrawer(l: Lang) {
+function openDrawer(l0: Lang) {
+  const l = L(l0);
   const t = TIERS.find((x) => x.n === l.tier)!;
   const body = $('#drawer-body');
   const dl = el('dl', 'facts');
   const add = (k: string, v: string) => dl.append(el('dt', '', k), el('dd', '', v));
-  add('Dificultad', `${t.emoji} Nivel ${t.n} · ${t.name}`);
-  add('Dónde', l.track === 'browser' ? '🌐 En el navegador' : '💻 Con app externa');
-  add('Cómo se ejecuta', l.runs);
-  add('Proyecto final', l.build);
-  if (l.note) add('Ojo', l.note);
+  add(U.dDifficulty, `${t.emoji} ${fill(U.level, { n: t.n })} · ${tierName(t.n)}`);
+  add(U.dWhere, where(l));
+  add(U.dRuns, l.runs);
+  add(U.dBuild, l.build);
+  if (l.note) add(U.dNote, l.note);
   const kids: HTMLElement[] = [el('span', `d-badge lang-${l.track}`, l.short), el('h2', 'd-name', l.name), el('p', 'd-why', l.why), dl];
   kids[1].id = 'd-name';
   if (l.status === 'live' && l.url) {
-    const a = el('a', 'btn btn-run', `Empezar ${l.name} →`);
-    a.href = l.url;
+    const a = el('a', 'btn btn-run', fill(U.dStart, { name: l.name }));
+    a.href = withLang(l.url);
     kids.push(a);
   } else {
-    kids.push(el('p', 'd-soon', l.status === 'next' ? '🔜 Es lo siguiente que llega.' : `🗓️ Llega en la ronda ${l.round}. Vamos de dos en dos, de fácil a difícil.`));
+    kids.push(el('p', 'd-soon', l.status === 'next' ? U.dSoonNext : fill(U.dSoonRound, { n: l.round })));
   }
   body.replaceChildren(...kids);
   const d = $<HTMLDialogElement>('#drawer');
@@ -142,7 +168,7 @@ function openDrawer(l: Lang) {
 }
 
 // ---------- mascot ----------
-const LINES = ['¡Rómpeme!', 'Equivocarse aquí suma puntos.', 'Un error es una pista, no un suspenso.', '¿Bucle infinito? Yo lo paro.', 'Si no peta, no aprendes.', 'Hoy rompemos JavaScript.'];
+const LINES = P.mascot;
 function setupMascot() {
   const m = $('#mascot');
   const b = $('#bubble');
@@ -164,7 +190,9 @@ function setupMascot() {
 $('#drawer-close').addEventListener('click', () => $<HTMLDialogElement>('#drawer').close());
 $('#drawer').addEventListener('click', (e) => e.target === e.currentTarget && $<HTMLDialogElement>('#drawer').close());
 applyTheme(readChoice(localStorage));
-mountThemePicker($('#theme-host'));
+translateStatic();
+mountLangPicker($('#lang-host'), LOC, U.langMenu);
+mountThemePicker($('#theme-host'), { label: U.theme, menu: U.themeMenu, names: U.themes });
 setupFilters();
 setupMascot();
 render();
