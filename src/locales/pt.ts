@@ -50,7 +50,7 @@ const pt: HubPack = {
     ts: { why: 'JavaScript com cinto de segurança.', runs: 'No seu navegador: compila ali mesmo pra JavaScript.', build: 'Uma lista de tarefas sem bugs de tipo.' },
     php: { why: 'Metade da web roda em PHP, WordPress incluído.', runs: 'No seu navegador com PHP em WebAssembly.', build: 'Um inventário com classes, tipos e match.', note: 'Na primeira vez baixa bastante coisa. Depois fica em cache.' },
     git: { name: 'Terminal e Git', why: 'Todo programador usa, todo dia.', runs: "No seu navegador: um terminal e Git de verdade, sem instalar nada.", build: 'Seu primeiro repo no GitHub.' },
-    go: { why: 'Servidores rápidos e ferramentas de nuvem.', runs: 'Instale Go e VS Code. Grátis.', build: 'Um servidor web pequeno.' },
+    go: { why: 'Servidores rápidos e ferramentas de nuvem.', runs: 'No navegador, com os erros reais do compilador Go.', build: 'A loja do herói: structs, slices e erros.', note: 'Na primeira vez baixa bastante. Depois fica em cache.' },
     java: { why: 'Empresas, Android e Minecraft.', runs: 'Instale o JDK e VS Code ou IntelliJ Community. Grátis.', build: 'Um jogo de cartas no console.' },
     csharp: { why: 'Jogos com Unity e apps de Windows.', runs: 'Instale .NET e VS Code. Grátis.', build: 'Um mini jogo que depois você leva pro Unity.' },
     kotlin: { why: 'Apps Android modernos.', runs: 'Instale o Android Studio. Grátis.', build: 'Um app Android simples.' },
