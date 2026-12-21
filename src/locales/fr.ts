@@ -55,7 +55,7 @@ const fr: HubPack = {
     csharp: { why: 'Jeux avec Unity et applis Windows.', runs: 'Dans ton navigateur, avec le vrai compilateur .NET (Roslyn).', build: 'La boutique du héros : classes, listes et exceptions.', note: "La première visite télécharge pas mal (environ 26 Mo). Ensuite, c'est en cache." },
     kotlin: { why: "Applis Android modernes.", runs: "Dans ton navigateur. Le serveur officiel de Kotlin (JetBrains) compile.", build: "La boutique du héros : data class, listes et nulls.", note: "Ton code est envoyé à kotlinlang.org pour être compilé. Juste le code." },
     arduino: { why: "Électronique : lumières, capteurs, robots.", runs: "Dans ton navigateur, sur une carte Uno simulée. Rien à acheter.", build: "Un feu tricolore et un SOS en morse avec des LED.", note: "Ton sketch est compilé par Wokwi (hexi.wokwi.com). Juste le code." },
-    c: { why: 'Comprendre comment la machine marche de l\'intérieur.', runs: 'Tu installes un compilateur (gcc ou clang) et VS Code. Gratuit.', build: 'Ta propre mini-calculatrice en terminal.' },
+    c: { why: "Comprendre comment la machine marche de l'intérieur.", runs: "Dans ton navigateur. Un vrai GCC compile sur Compiler Explorer.", build: "La boutique du héros avec des structs, des pointeurs et malloc.", note: "Ton code est envoyé à godbolt.org pour être compilé et exécuté. Seulement le code." },
     cpp: { why: 'Moteurs de jeux et programmes qui volent.', runs: 'Un compilateur (g++ ou clang++) et VS Code. Gratuit.', build: 'Un jeu 2D avec une librairie simple.' },
     rust: { why: 'La vitesse du C++ sans ses trous de mémoire.', runs: 'Tu installes Rust avec rustup et VS Code. Gratuit.', build: 'Un outil en terminal sûr et rapide.' },
   },

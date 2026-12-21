@@ -55,7 +55,7 @@ const en: HubPack = {
     csharp: { why: 'Games with Unity and Windows apps.', runs: 'In your browser, with the real .NET compiler (Roslyn).', build: "The hero's shop: classes, lists and exceptions.", note: 'The first visit downloads quite a lot (about 26 MB). After that it is cached.' },
     kotlin: { why: "Modern Android apps.", runs: "In your browser. The official Kotlin server (JetBrains) compiles it.", build: "The hero's shop: data classes, lists and nulls.", note: "Your code is sent to kotlinlang.org to compile it. Only the code." },
     arduino: { why: "Electronics: lights, sensors, robots.", runs: "In your browser, on a simulated Uno board. Nothing to buy.", build: "A traffic light and an SOS in Morse with LEDs.", note: "Your sketch is compiled by Wokwi (hexi.wokwi.com). Only the code." },
-    c: { why: 'Understand how the machine works inside.', runs: 'Install a compiler (gcc or clang) and VS Code. Free.', build: 'Your own little terminal calculator.' },
+    c: { why: "Understand how the machine works inside.", runs: "In your browser. Real GCC compiles it on Compiler Explorer.", build: "The hero's shop with structs, pointers and malloc.", note: "Your code is sent to godbolt.org to compile and run it. Only the code." },
     cpp: { why: 'Game engines and programs that fly.', runs: 'A compiler (g++ or clang++) and VS Code. Free.', build: 'A 2D game with a simple library.' },
     rust: { why: 'C++ speed without its memory holes.', runs: 'Install Rust with rustup and VS Code. Free.', build: 'A safe, fast terminal tool.' },
   },

@@ -55,7 +55,7 @@ const it: HubPack = {
     csharp: { why: 'Giochi con Unity e app Windows.', runs: 'Nel tuo browser, con il vero compilatore .NET (Roslyn).', build: "Il negozio dell'eroe: classi, liste ed eccezioni.", note: 'La prima volta scarica parecchio (circa 26 MB). Poi resta in cache.' },
     kotlin: { why: "App Android moderne.", runs: "Nel tuo browser. Compila il server ufficiale di Kotlin (JetBrains).", build: "Il negozio dell'eroe: data class, liste e null.", note: "Il tuo codice viene inviato a kotlinlang.org per compilarlo. Solo il codice." },
     arduino: { why: "Elettronica: luci, sensori, robot.", runs: "Nel tuo browser, con una scheda Uno simulata. Niente da comprare.", build: "Un semaforo e un SOS in Morse con i LED.", note: "Il tuo sketch viene compilato da Wokwi (hexi.wokwi.com). Solo il codice." },
-    c: { why: 'Capire come funziona la macchina dentro.', runs: 'Installi un compilatore (gcc o clang) e VS Code. Gratis.', build: 'La tua mini calcolatrice da terminale.' },
+    c: { why: "Capire come funziona la macchina dentro.", runs: "Nel tuo browser. Un vero GCC compila su Compiler Explorer.", build: "Il negozio dell'eroe con struct, puntatori e malloc.", note: "Il tuo codice viene inviato a godbolt.org per compilarlo ed eseguirlo. Solo il codice." },
     cpp: { why: 'Motori di gioco e programmi che volano.', runs: 'Compilatore (g++ o clang++) e VS Code. Gratis.', build: 'Un gioco 2D con una libreria semplice.' },
     rust: { why: 'La velocità del C++ senza i suoi buchi di memoria.', runs: 'Installi Rust con rustup e VS Code. Gratis.', build: 'Uno strumento da terminale sicuro e veloce.' },
   },
