@@ -51,7 +51,7 @@ const de: HubPack = {
     php: { why: 'Das halbe Web läuft mit PHP, WordPress inklusive.', runs: 'In deinem Browser mit PHP als WebAssembly.', build: 'Ein Inventar mit Klassen, Typen und match.', note: 'Beim ersten Mal lädt es ziemlich viel. Danach kommt es aus dem Cache.' },
     git: { name: 'Terminal und Git', why: 'Jeder Entwickler nutzt es, jeden Tag.', runs: "In deinem Browser: ein Terminal und echtes Git, nichts zu installieren.", build: 'Dein erstes Repo auf GitHub.' },
     go: { why: 'Schnelle Server und Cloud-Tools.', runs: 'Im Browser, mit echten Fehlern des Go-Compilers.', build: 'Der Laden des Helden: Structs, Slices und Fehler.', note: 'Beim ersten Mal lädt es ziemlich viel. Danach kommt es aus dem Cache.' },
-    java: { why: 'Firmen, Android und Minecraft.', runs: 'Du installierst das JDK und VS Code oder IntelliJ Community. Kostenlos.', build: 'Ein Kartenspiel in der Konsole.' },
+    java: { why: 'Firmen, Android und Minecraft.', runs: 'In deinem Browser, mit echtem javac, der jeden Fehler meldet.', build: 'Der Laden des Helden: Klassen, Listen und Exceptions.', note: 'Beim ersten Besuch wird einiges geladen. Danach kommt es aus dem Cache.' },
     csharp: { why: 'Spiele mit Unity und Windows-Apps.', runs: 'Du installierst .NET und VS Code. Kostenlos.', build: 'Ein Minispiel, das du später mit nach Unity nimmst.' },
     kotlin: { why: 'Moderne Android-Apps.', runs: 'Du installierst Android Studio. Kostenlos.', build: 'Eine einfache Android-App.' },
     arduino: { why: 'Elektronik: Lichter, Sensoren, Roboter.', runs: 'Arduino IDE (kostenlos). Kein Board? Nimm den kostenlosen Simulator Wokwi.', build: 'Eine Ampel mit Knopf.' },

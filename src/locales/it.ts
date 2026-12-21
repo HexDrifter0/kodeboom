@@ -51,7 +51,7 @@ const it: HubPack = {
     php: { why: 'Metà del web gira su PHP, WordPress compreso.', runs: 'Nel tuo browser con PHP in WebAssembly.', build: 'Un inventario con classi, tipi e match.', note: 'La prima volta scarica parecchio. Poi va dalla cache.' },
     git: { name: 'Terminale e Git', why: 'Lo usa ogni programmatore, ogni giorno.', runs: "Nel tuo browser: un terminale e Git vero, senza installare niente.", build: 'Il tuo primo repo su GitHub.' },
     go: { why: 'Server veloci e strumenti cloud.', runs: 'Nel browser, con i veri errori del compilatore Go.', build: "Il negozio dell'eroe: struct, slice ed errori.", note: 'La prima volta scarica parecchio. Poi resta in cache.' },
-    java: { why: 'Aziende, Android e Minecraft.', runs: 'Installi il JDK e VS Code o IntelliJ Community. Gratis.', build: 'Un gioco di carte da console.' },
+    java: { why: 'Aziende, Android e Minecraft.', runs: 'Nel tuo browser, con il vero javac che segnala ogni errore.', build: "Il negozio dell'eroe: classi, liste ed eccezioni.", note: 'La prima volta scarica parecchio. Poi resta in cache.' },
     csharp: { why: 'Giochi con Unity e app Windows.', runs: 'Installi .NET e VS Code. Gratis.', build: 'Un mini gioco da portare poi su Unity.' },
     kotlin: { why: 'App Android moderne.', runs: 'Installi Android Studio. Gratis.', build: "Un'app Android semplice." },
     arduino: { why: 'Elettronica: luci, sensori, robot.', runs: 'Arduino IDE (gratis). Niente scheda? Usa il simulatore gratuito Wokwi.', build: 'Un semaforo con luci e pulsante.' },
