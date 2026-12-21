@@ -103,8 +103,9 @@ export const LANGS: Lang[] = [
     note: 'Tu código se envía a godbolt.org para compilarlo y ejecutarlo. Solo el código.',
   },
   {
-    id: 'cpp', name: 'C++', short: 'C++', track: 'app', tier: 7, round: 8, status: 'planned',
-    runs: 'Compilador (g++ o clang++) y VS Code. Gratis.', build: 'Un juego 2D con una librería sencilla.', why: 'Motores de juegos y programas que vuelan.',
+    id: 'cpp', name: 'C++', short: 'C++', track: 'browser', tier: 7, round: 0, status: 'live', url: 'https://kodeboom-cpp.pages.dev/',
+    runs: 'En tu navegador. Compila g++ de verdad en Compiler Explorer.', build: 'La tienda del héroe con clases, vectores y excepciones.', why: 'Motores de juegos y programas que vuelan.',
+    note: 'Tu código se envía a godbolt.org para compilarlo y ejecutarlo. Solo el código.',
   },
   {
     id: 'rust', name: 'Rust', short: 'Rs', track: 'app', tier: 8, round: 9, status: 'planned',
