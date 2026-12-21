@@ -32,3 +32,7 @@ bun run check    # typecheck + tests + build
 Static site on Cloudflare Pages. Strict CSP (`default-src 'none'`, no inline scripts or styles, no `unsafe-*`), HSTS, `frame-ancestors 'none'`, no trackers, no cookies, no third-party requests. Fonts are self-hosted.
 
 See [ARCHITECTURE.md](ARCHITECTURE.md). MIT licence. Made by [HexDrifter](https://hexdrifter.pages.dev).
+
+## Languages
+
+The site is available in Español, English, Português (BR), Français, Deutsch and Italiano. It picks your browser language and remembers your choice. Add `?lang=en` (or pt, fr, de, it) to any link to force one.
