@@ -1,0 +1,25 @@
+{
+  "name": "kodeboom-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kodeboom: roadmap to learn programming by breaking things. Filters, difficulty tiers, themes.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "check": "tsc -p tsconfig.json --noEmit && vitest run && vite build"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.16"
+  }
+}

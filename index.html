@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="/theme-boot.js"></script>
+    <title>Kodeboom: aprende a programar rompiendo cosas</title>
+    <meta name="description" content="Roadmap gratis para aprender a programar rompiendo código a propósito. Errores explicados de colega a colega. De la Chispa al Jefe final: JavaScript, Python, SQL, C++, Rust y más." />
+    <meta name="theme-color" content="#fff4e0" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="canonical" href="https://kodeboom.pages.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kodeboom: aprende a programar rompiendo cosas" />
+    <meta property="og:description" content="Rompe el código a propósito, lee el error de colega a colega y arréglalo. Roadmap gratis, sin cuentas." />
+    <meta property="og:image" content="https://kodeboom.pages.dev/og.jpg" />
+    <meta property="og:url" content="https://kodeboom.pages.dev/" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip" href="#roadmap">Saltar al roadmap</a>
+    <header class="top">
+      <a class="brand" href="/" aria-label="Kodeboom, inicio">
+        <img src="/icon-64.png" width="36" height="36" alt="" />
+        <span class="brand-name">KODEBOOM</span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#roadmap">Roadmap</a>
+        <a href="#como">Cómo va</a>
+        <a href="#final">Proyecto libre</a>
+      </nav>
+      <div id="theme-host"></div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <p class="kicker">Gratis · Sin cuentas · En español</p>
+          <h1 class="hero-title">Aprende a programar <span class="boom-word">rompiendo</span> cosas.</h1>
+          <p class="hero-sub">Aquí no te riñen por equivocarte. Te pedimos que lo rompas a propósito, te explicamos el error como un colega y luego lo arreglas tú.</p>
+          <div class="hero-cta">
+            <a class="btn btn-run" href="https://kodeboom-js.pages.dev/">Empieza con JavaScript →</a>
+            <a class="btn btn-ghost" href="#roadmap">Ver el roadmap</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img id="mascot" class="mascot" src="/mascot.webp" width="420" height="420" alt="Bomba sonriente con una llave inglesa, la mascota de Kodeboom" />
+          <div class="bubble" id="bubble" aria-live="polite">¡Rómpeme!</div>
+        </div>
+      </section>
+
+      <section id="roadmap" class="roadmap-sec" aria-labelledby="rm-title">
+        <div class="sec-head">
+          <h2 id="rm-title">El roadmap</h2>
+          <p>De lo más fácil a lo más bestia. Filtra y míralo moverse.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtros">
+          <div class="seg" role="radiogroup" aria-label="Dónde se programa">
+            <button class="chip" role="radio" data-track="all" aria-checked="true">Todo</button>
+            <button class="chip chip-browser" role="radio" data-track="browser" aria-checked="false">🌐 En el navegador</button>
+            <button class="chip chip-app" role="radio" data-track="app" aria-checked="false">💻 Con app externa</button>
+          </div>
+          <div class="tier-filter">
+            <p class="filter-label" id="tier-label">Dificultad</p>
+            <div id="tier-chips" class="tier-chips" role="group" aria-labelledby="tier-label"></div>
+          </div>
+          <label class="switch"><input type="checkbox" id="only-live" /> <span>Solo lo que ya está disponible</span></label>
+          <p id="count" class="count" aria-live="polite"></p>
+        </div>
+
+        <div class="legend" aria-hidden="true">
+          <span class="lg lg-browser">🌐 En el navegador</span>
+          <span class="lg lg-app">💻 Con app externa</span>
+        </div>
+        <ol id="roadmap-list" class="roadmap" data-track="all"></ol>
+        <p id="empty" class="empty" hidden>Con esos filtros no queda nada. Prueba a quitar alguno.</p>
+      </section>
+
+      <section id="como" class="how" aria-labelledby="how-title">
+        <h2 id="how-title">Cómo va cada nivel</h2>
+        <ol class="steps">
+          <li class="step"><span class="step-n">1</span><h3>Rómpelo 💥</h3><p>Te damos código que funciona y te decimos cómo cargártelo.</p></li>
+          <li class="step"><span class="step-n">2</span><h3>Lee al colega 🗣️</h3><p>El error te lo explicamos en cristiano, con el error real al lado para que aprendas a leerlo.</p></li>
+          <li class="step"><span class="step-n">3</span><h3>Arréglalo 🔧</h3><p>Lo arreglas y construyes algo con lo aprendido. Cada lenguaje acaba con un proyecto.</p></li>
+        </ol>
+      </section>
+
+      <section id="final" class="final" aria-labelledby="final-title">
+        <div class="final-card">
+          <p class="kicker">Cuando lo hayas roto todo</p>
+          <h2 id="final-title">👹 El proyecto libre</h2>
+          <p>Al final no hay examen. Eliges qué quieres construir, eliges solo los lenguajes que de verdad necesita y lo programas en tu ordenador, a tu manera.</p>
+          <ul class="ideas">
+            <li><b>Una web con base de datos:</b> HTML/CSS, JavaScript y SQL.</li>
+            <li><b>Un bot para tu servidor:</b> Python o JavaScript.</li>
+            <li><b>Un juego:</b> C# con Unity, o C++.</li>
+            <li><b>Un robot o una alarma:</b> Arduino.</li>
+          </ul>
+          <p class="muted">Sin notas, sin prisa. Solo tú, tu código y las ganas de romperlo.</p>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="drawer" class="drawer" aria-labelledby="d-name">
+      <div class="drawer-close-row"><button id="drawer-close" class="btn btn-ghost btn-sm" type="button" aria-label="Cerrar">✕</button></div>
+      <div id="drawer-body"></div>
+    </dialog>
+
+    <footer class="foot">
+      <p>Kodeboom es gratis y de código abierto (MIT). Hecho por <a href="https://hexdrifter.pages.dev/">HexDrifter</a>.</p>
+      <p><a href="https://github.com/HexDrifter0/kodeboom">GitHub</a></p>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
