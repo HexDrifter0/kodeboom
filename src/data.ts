@@ -98,8 +98,9 @@ export const LANGS: Lang[] = [
     note: 'Tu sketch se compila en Wokwi (hexi.wokwi.com). Solo el código.',
   },
   {
-    id: 'c', name: 'C', short: 'C', track: 'app', tier: 6, round: 7, status: 'planned',
-    runs: 'Instalas un compilador (gcc o clang) y VS Code. Gratis.', build: 'Tu propia mini calculadora de terminal.', why: 'Entender cómo funciona la máquina por dentro.',
+    id: 'c', name: 'C', short: 'C', track: 'browser', tier: 6, round: 0, status: 'live', url: 'https://kodeboom-c.pages.dev/',
+    runs: 'En tu navegador. Compila GCC de verdad en Compiler Explorer.', build: 'La tienda del héroe con structs, punteros y malloc.', why: 'Entender cómo funciona la máquina por dentro.',
+    note: 'Tu código se envía a godbolt.org para compilarlo y ejecutarlo. Solo el código.',
   },
   {
     id: 'cpp', name: 'C++', short: 'C++', track: 'app', tier: 7, round: 8, status: 'planned',
