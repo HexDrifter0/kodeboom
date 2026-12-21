@@ -48,7 +48,7 @@ const en: HubPack = {
     sql: { why: 'Asking questions of your data.', runs: 'In your browser with SQLite compiled to WebAssembly.', build: 'The database for a shop.' },
     lua: { why: 'Game mods: Roblox, WoW, Neovim.', runs: 'In your browser with Lua compiled to WebAssembly.', build: 'A simple mod for a game.' },
     ts: { why: 'JavaScript with a seatbelt.', runs: 'In your browser: compiled to JavaScript right there.', build: 'A to-do list with no type bugs.' },
-    php: { why: 'Half the web runs on PHP, WordPress included.', runs: 'In your browser with PHP compiled to WebAssembly.', build: 'A contact form with a pretend server.', note: 'The first visit downloads quite a lot. After that it is cached.' },
+    php: { why: 'Half the web runs on PHP, WordPress included.', runs: 'In your browser with PHP compiled to WebAssembly.', build: 'An inventory with classes, types and match.', note: 'The first visit downloads quite a lot. After that it is cached.' },
     git: { name: 'Terminal & Git', why: 'Every programmer uses it, every day.', runs: "In your computer's terminal. We guide you step by step.", build: 'Your first repo on GitHub.' },
     go: { why: 'Fast servers and cloud tools.', runs: 'Install Go and VS Code. Free.', build: 'A small web server.' },
     java: { why: 'Companies, Android and Minecraft.', runs: 'Install the JDK and VS Code or IntelliJ Community. Free.', build: 'A console card game.' },
