@@ -42,7 +42,7 @@ const it: HubPack = {
     8: { name: 'Boss finale', blurb: 'Il compilatore ti tiene d’occhio. Se passi qui, passi tutto.' },
   },
   langs: {
-    htmlcss: { name: 'HTML e CSS', why: 'Pelle e ossa di qualsiasi sito.', runs: 'Nel tuo browser, in una scatola isolata.', build: 'Il tuo sito personale.' },
+    htmlcss: { name: 'HTML e CSS', why: 'Pelle e ossa di qualsiasi sito.', runs: 'Nel tuo browser, in una scatola isolata.', build: 'La tua carta giocatore.' },
     js: { why: 'Il linguaggio del web. Pulsanti, giochi, app.', runs: 'Nel tuo browser, isolato in un Web Worker. Niente da installare.', build: 'Boom Clicker, un mini gioco.' },
     python: { why: 'Script, dati, IA e cybersecurity.', runs: 'Nel tuo browser con Pyodide (Python in WebAssembly).', build: 'Un bot testuale con memoria.', note: 'La prima volta scarica circa 10 MB. Poi va dalla cache.' },
     sql: { why: 'Fare domande ai dati.', runs: 'Nel tuo browser con SQLite in WebAssembly.', build: 'Il database di un negozio.' },
