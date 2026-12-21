@@ -69,8 +69,8 @@ export const LANGS: Lang[] = [
     note: 'La primera vez descarga bastante. Después va de caché.',
   },
   {
-    id: 'git', name: 'Terminal y Git', short: '>_', track: 'app', tier: 3, round: 4, status: 'planned',
-    runs: 'En la terminal de tu ordenador. Te guiamos paso a paso.', build: 'Tu primer repo en GitHub.', why: 'Lo usa cualquier programador, todos los días.',
+    id: 'git', name: 'Terminal y Git', short: '>_', track: 'browser', tier: 3, round: 0, status: 'live', url: 'https://kodeboom-git.pages.dev/',
+    runs: 'En tu navegador: una terminal y Git de verdad, sin instalar nada.', build: 'Tu primer repo en GitHub.', why: 'Lo usa cualquier programador, todos los días.',
   },
   {
     id: 'go', name: 'Go', short: 'Go', track: 'app', tier: 5, round: 4, status: 'planned',
