@@ -57,11 +57,11 @@ export const LANGS: Lang[] = [
   },
   {
     id: 'lua', name: 'Lua', short: 'Lua', track: 'browser', tier: 3, round: 0, status: 'live', url: 'https://kodeboom-lua.pages.dev/',
-    runs: 'En tu navegador con Lua hecho WebAssembly.', build: 'Un mod sencillo para un juego.', why: 'Mods de juegos: Roblox, WoW, Neovim.',
+    runs: 'En tu navegador: Lua 5.3 de verdad, en JavaScript puro.', build: 'Un mod sencillo para un juego.', why: 'Mods de juegos: Roblox, WoW, Neovim.',
   },
   {
-    id: 'ts', name: 'TypeScript', short: 'TS', track: 'browser', tier: 4, round: 3, status: 'planned',
-    runs: 'En tu navegador: se compila ahí mismo a JavaScript.', build: 'Una lista de tareas sin bugs de tipos.', why: 'JavaScript con cinturón de seguridad.',
+    id: 'ts', name: 'TypeScript', short: 'TS', track: 'browser', tier: 4, round: 0, status: 'live', url: 'https://kodeboom-ts.pages.dev/',
+    runs: 'En tu navegador, con el compilador de TypeScript de verdad.', build: 'Un inventario tipado, sin bugs de tipos.', why: 'JavaScript con cinturón de seguridad.',
   },
   {
     id: 'php', name: 'PHP', short: 'PHP', track: 'browser', tier: 4, round: 3, status: 'planned',
