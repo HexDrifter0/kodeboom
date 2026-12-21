@@ -39,8 +39,8 @@ export interface Lang {
 
 export const LANGS: Lang[] = [
   {
-    id: 'htmlcss', name: 'HTML y CSS', short: '</>', track: 'browser', tier: 1, round: 1, status: 'next',
-    runs: 'En tu navegador, en una caja aislada.', build: 'Tu propia web personal.', why: 'La piel y los huesos de cualquier web.',
+    id: 'htmlcss', name: 'HTML y CSS', short: '</>', track: 'browser', tier: 1, round: 0, status: 'live', url: 'https://kodeboom-htmlcss.pages.dev/',
+    runs: 'En tu navegador, en una caja aislada.', build: 'Tu tarjeta de jugador.', why: 'La piel y los huesos de cualquier web.',
   },
   {
     id: 'js', name: 'JavaScript', short: 'JS', track: 'browser', tier: 2, round: 0, status: 'live', url: 'https://kodeboom-js.pages.dev/',
@@ -52,11 +52,11 @@ export const LANGS: Lang[] = [
     note: 'La primera vez descarga unos 10 MB. Después va de caché.',
   },
   {
-    id: 'sql', name: 'SQL', short: 'SQL', track: 'browser', tier: 3, round: 2, status: 'planned',
+    id: 'sql', name: 'SQL', short: 'SQL', track: 'browser', tier: 3, round: 2, status: 'next',
     runs: 'En tu navegador con SQLite hecho WebAssembly.', build: 'La base de datos de una tienda.', why: 'Preguntarle cosas a los datos.',
   },
   {
-    id: 'lua', name: 'Lua', short: 'Lua', track: 'browser', tier: 3, round: 2, status: 'planned',
+    id: 'lua', name: 'Lua', short: 'Lua', track: 'browser', tier: 3, round: 2, status: 'next',
     runs: 'En tu navegador con Lua hecho WebAssembly.', build: 'Un mod sencillo para un juego.', why: 'Mods de juegos: Roblox, WoW, Neovim.',
   },
   {
