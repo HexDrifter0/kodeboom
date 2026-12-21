@@ -52,7 +52,7 @@ export const LANGS: Lang[] = [
     note: 'La primera vez descarga unos 10 MB. Después va de caché.',
   },
   {
-    id: 'sql', name: 'SQL', short: 'SQL', track: 'browser', tier: 3, round: 2, status: 'next',
+    id: 'sql', name: 'SQL', short: 'SQL', track: 'browser', tier: 3, round: 0, status: 'live', url: 'https://kodeboom-sql.pages.dev/',
     runs: 'En tu navegador con SQLite hecho WebAssembly.', build: 'La base de datos de una tienda.', why: 'Preguntarle cosas a los datos.',
   },
   {
