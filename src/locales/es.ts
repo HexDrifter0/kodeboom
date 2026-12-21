@@ -52,7 +52,7 @@ const es: HubPack = {
     git: { name: 'Terminal y Git', why: 'Lo usa cualquier programador, todos los días.', runs: 'En la terminal de tu ordenador. Te guiamos paso a paso.', build: 'Tu primer repo en GitHub.' },
     go: { why: 'Servidores rápidos y herramientas de la nube.', runs: 'En tu navegador, con los errores del compilador de Go de verdad.', build: 'La tienda del héroe: structs, slices y errores.', note: 'La primera vez descarga bastante. Después va de caché.' },
     java: { why: 'Empresas, Android y Minecraft.', runs: 'En tu navegador, con javac de verdad avisando de cada error.', build: 'La tienda del héroe: clases, listas y excepciones.', note: 'La primera vez descarga bastante. Después va de caché.' },
-    csharp: { why: 'Videojuegos con Unity y apps de Windows.', runs: 'Instalas .NET y VS Code. Gratis.', build: 'Un mini juego que luego puedes llevar a Unity.' },
+    csharp: { why: 'Videojuegos con Unity y apps de Windows.', runs: 'En tu navegador, con el compilador de .NET (Roslyn) de verdad.', build: 'La tienda del héroe: clases, listas y excepciones.', note: 'La primera vez descarga bastante (unos 26 MB). Después va de caché.' },
     kotlin: { why: 'Apps de Android modernas.', runs: 'Instalas Android Studio. Gratis.', build: 'Una app de Android sencilla.' },
     arduino: { why: 'Electrónica: luces, sensores, robots.', runs: 'Arduino IDE (gratis). Sin placa, puedes usar el simulador gratuito Wokwi.', build: 'Un semáforo con luces y botón.' },
     c: { why: 'Entender cómo funciona la máquina por dentro.', runs: 'Instalas un compilador (gcc o clang) y VS Code. Gratis.', build: 'Tu propia mini calculadora de terminal.' },

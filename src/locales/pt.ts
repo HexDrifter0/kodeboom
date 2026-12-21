@@ -52,7 +52,7 @@ const pt: HubPack = {
     git: { name: 'Terminal e Git', why: 'Todo programador usa, todo dia.', runs: "No seu navegador: um terminal e Git de verdade, sem instalar nada.", build: 'Seu primeiro repo no GitHub.' },
     go: { why: 'Servidores rápidos e ferramentas de nuvem.', runs: 'No navegador, com os erros reais do compilador Go.', build: 'A loja do herói: structs, slices e erros.', note: 'Na primeira vez baixa bastante. Depois fica em cache.' },
     java: { why: 'Empresas, Android e Minecraft.', runs: 'No seu navegador, com o javac de verdade avisando cada erro.', build: 'A loja do herói: classes, listas e exceções.', note: 'Na primeira vez baixa bastante. Depois fica em cache.' },
-    csharp: { why: 'Jogos com Unity e apps de Windows.', runs: 'Instale .NET e VS Code. Grátis.', build: 'Um mini jogo que depois você leva pro Unity.' },
+    csharp: { why: 'Jogos com Unity e apps de Windows.', runs: 'No seu navegador, com o compilador .NET (Roslyn) de verdade.', build: 'A loja do herói: classes, listas e exceções.', note: 'Na primeira vez baixa bastante (uns 26 MB). Depois fica em cache.' },
     kotlin: { why: 'Apps Android modernos.', runs: 'Instale o Android Studio. Grátis.', build: 'Um app Android simples.' },
     arduino: { why: 'Eletrônica: luzes, sensores, robôs.', runs: 'Arduino IDE (grátis). Sem placa? Use o simulador grátis Wokwi.', build: 'Um semáforo com luzes e botão.' },
     c: { why: 'Entender como a máquina funciona por dentro.', runs: 'Instale um compilador (gcc ou clang) e VS Code. Grátis.', build: 'Sua própria mini calculadora de terminal.' },

@@ -52,7 +52,7 @@ const de: HubPack = {
     git: { name: 'Terminal und Git', why: 'Jeder Entwickler nutzt es, jeden Tag.', runs: "In deinem Browser: ein Terminal und echtes Git, nichts zu installieren.", build: 'Dein erstes Repo auf GitHub.' },
     go: { why: 'Schnelle Server und Cloud-Tools.', runs: 'Im Browser, mit echten Fehlern des Go-Compilers.', build: 'Der Laden des Helden: Structs, Slices und Fehler.', note: 'Beim ersten Mal lädt es ziemlich viel. Danach kommt es aus dem Cache.' },
     java: { why: 'Firmen, Android und Minecraft.', runs: 'In deinem Browser, mit echtem javac, der jeden Fehler meldet.', build: 'Der Laden des Helden: Klassen, Listen und Exceptions.', note: 'Beim ersten Besuch wird einiges geladen. Danach kommt es aus dem Cache.' },
-    csharp: { why: 'Spiele mit Unity und Windows-Apps.', runs: 'Du installierst .NET und VS Code. Kostenlos.', build: 'Ein Minispiel, das du später mit nach Unity nimmst.' },
+    csharp: { why: 'Spiele mit Unity und Windows-Apps.', runs: 'In deinem Browser, mit dem echten .NET-Compiler (Roslyn).', build: 'Der Laden des Helden: Klassen, Listen und Exceptions.', note: 'Beim ersten Besuch werden etwa 26 MB geladen. Danach kommt es aus dem Cache.' },
     kotlin: { why: 'Moderne Android-Apps.', runs: 'Du installierst Android Studio. Kostenlos.', build: 'Eine einfache Android-App.' },
     arduino: { why: 'Elektronik: Lichter, Sensoren, Roboter.', runs: 'Arduino IDE (kostenlos). Kein Board? Nimm den kostenlosen Simulator Wokwi.', build: 'Eine Ampel mit Knopf.' },
     c: { why: 'Verstehen, wie die Maschine innen tickt.', runs: 'Du installierst einen Compiler (gcc oder clang) und VS Code. Kostenlos.', build: 'Dein eigener kleiner Terminal-Rechner.' },
