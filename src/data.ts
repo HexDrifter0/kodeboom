@@ -88,12 +88,14 @@ export const LANGS: Lang[] = [
     note: 'La primera vez descarga bastante (unos 26 MB). Después va de caché.',
   },
   {
-    id: 'kotlin', name: 'Kotlin', short: 'Kt', track: 'app', tier: 5, round: 6, status: 'planned',
-    runs: 'Instalas Android Studio. Gratis.', build: 'Una app de Android sencilla.', why: 'Apps de Android modernas.',
+    id: 'kotlin', name: 'Kotlin', short: 'Kt', track: 'browser', tier: 5, round: 0, status: 'live', url: 'https://kodeboom-kotlin.pages.dev/',
+    runs: 'En tu navegador. Compila el servidor oficial de Kotlin (JetBrains).', build: 'La tienda del héroe: data class, listas y nulls.', why: 'Apps de Android modernas.',
+    note: 'Tu código se envía a kotlinlang.org para compilarlo. Solo el código.',
   },
   {
-    id: 'arduino', name: 'Arduino', short: 'Ard', track: 'app', tier: 5, round: 6, status: 'planned',
-    runs: 'Arduino IDE (gratis). Sin placa, puedes usar el simulador gratuito Wokwi.', build: 'Un semáforo con luces y botón.', why: 'Electrónica: luces, sensores, robots.',
+    id: 'arduino', name: 'Arduino', short: 'Ard', track: 'browser', tier: 5, round: 0, status: 'live', url: 'https://kodeboom-arduino.pages.dev/',
+    runs: 'En tu navegador, con una placa Uno simulada. Sin comprar nada.', build: 'Un semáforo y un SOS en Morse con LEDs.', why: 'Electrónica: luces, sensores, robots.',
+    note: 'Tu sketch se compila en Wokwi (hexi.wokwi.com). Solo el código.',
   },
   {
     id: 'c', name: 'C', short: 'C', track: 'app', tier: 6, round: 7, status: 'planned',
