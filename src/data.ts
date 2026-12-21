@@ -83,8 +83,9 @@ export const LANGS: Lang[] = [
     note: 'La primera vez descarga bastante. Después va de caché.',
   },
   {
-    id: 'csharp', name: 'C#', short: 'C#', track: 'app', tier: 5, round: 5, status: 'planned',
-    runs: 'Instalas .NET y VS Code. Gratis.', build: 'Un mini juego que luego puedes llevar a Unity.', why: 'Videojuegos con Unity y apps de Windows.',
+    id: 'csharp', name: 'C#', short: 'C#', track: 'browser', tier: 5, round: 0, status: 'live', url: 'https://kodeboom-csharp.pages.dev/',
+    runs: 'En tu navegador, con el compilador de .NET (Roslyn) de verdad.', build: 'La tienda del héroe: clases, listas y excepciones.', why: 'Videojuegos con Unity y apps de Windows.',
+    note: 'La primera vez descarga bastante (unos 26 MB). Después va de caché.',
   },
   {
     id: 'kotlin', name: 'Kotlin', short: 'Kt', track: 'app', tier: 5, round: 6, status: 'planned',
