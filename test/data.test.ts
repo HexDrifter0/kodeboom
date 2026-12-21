@@ -56,7 +56,7 @@ describe('filters', () => {
     expect(r.map((l) => l.id).sort()).toEqual(['htmlcss', 'rust']);
   });
   it('only live', () => {
-    expect(LANGS.filter((l) => visible(l, { ...all, onlyLive: true })).map((l) => l.id)).toEqual(['htmlcss', 'js', 'python', 'sql', 'lua', 'ts', 'php', 'git', 'go']);
+    expect(LANGS.filter((l) => visible(l, { ...all, onlyLive: true })).map((l) => l.id)).toEqual(['htmlcss', 'js', 'python', 'sql', 'lua', 'ts', 'php', 'git', 'go', 'java']);
   });
   it('impossible combo is empty', () => {
     expect(LANGS.filter((l) => visible(l, { track: 'app', tiers: new Set([1]), onlyLive: false }))).toEqual([]);
