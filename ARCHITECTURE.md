@@ -39,3 +39,9 @@ The UI speaks es, en, pt (Brazil), fr, de and it. Spanish is the source text.
 1. Build its site in its own repo, reusing the theme files.
 2. In `src/data.ts`, set its `status: 'live'` and `url`.
 3. The tests enforce that live languages have a `https://*.pages.dev/` URL.
+
+## Pre-release security review
+
+Backfilled on 2026-12-21 with DeepSeek (a different AI from the one that built it), against 12 points: secrets, headers/CSP, CORS, rate limits, upload limits, deps, debug off, private files, sandbox escape/input validation, XSS, storage/privacy, CI security.
+
+Result: no FAIL. CI actions pinned to commit SHAs and `bun audit --audit-level=moderate` as hardening.
