@@ -64,8 +64,8 @@ export const LANGS: Lang[] = [
     runs: 'En tu navegador, con el compilador de TypeScript de verdad.', build: 'Un inventario tipado, sin bugs de tipos.', why: 'JavaScript con cinturón de seguridad.',
   },
   {
-    id: 'php', name: 'PHP', short: 'PHP', track: 'browser', tier: 4, round: 3, status: 'planned',
-    runs: 'En tu navegador con PHP hecho WebAssembly.', build: 'Un formulario de contacto con servidor de mentira.', why: 'Media web funciona con PHP, WordPress incluido.',
+    id: 'php', name: 'PHP', short: 'PHP', track: 'browser', tier: 4, round: 0, status: 'live', url: 'https://kodeboom-php.pages.dev/',
+    runs: 'En tu navegador: PHP 8.4 de verdad, hecho WebAssembly.', build: 'Un inventario con clases, tipos y match.', why: 'Media web funciona con PHP, WordPress incluido.',
     note: 'La primera vez descarga bastante. Después va de caché.',
   },
   {
