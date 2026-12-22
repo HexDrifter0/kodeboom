@@ -108,8 +108,9 @@ export const LANGS: Lang[] = [
     note: 'Tu código se envía a godbolt.org para compilarlo y ejecutarlo. Solo el código.',
   },
   {
-    id: 'rust', name: 'Rust', short: 'Rs', track: 'app', tier: 8, round: 9, status: 'planned',
-    runs: 'Instalas Rust con rustup y VS Code. Gratis.', build: 'Una herramienta de terminal segura y rápida.', why: 'Velocidad de C++ sin sus agujeros de memoria.',
+    id: 'rust', name: 'Rust', short: 'Rs', track: 'browser', tier: 8, round: 0, status: 'live', url: 'https://kodeboom-rust.pages.dev/',
+    runs: 'En tu navegador. Compila rustc de verdad en Compiler Explorer.', build: 'Un inventario con structs, lifetimes e iteradores.', why: 'Velocidad de C++ sin sus agujeros de memoria.',
+    note: 'Tu código se envía a godbolt.org para compilarlo y ejecutarlo. Solo el código.',
   },
 ];
 

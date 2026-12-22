@@ -57,7 +57,7 @@ const fr: HubPack = {
     arduino: { why: "Électronique : lumières, capteurs, robots.", runs: "Dans ton navigateur, sur une carte Uno simulée. Rien à acheter.", build: "Un feu tricolore et un SOS en morse avec des LED.", note: "Ton sketch est compilé par Wokwi (hexi.wokwi.com). Juste le code." },
     c: { why: "Comprendre comment la machine marche de l'intérieur.", runs: "Dans ton navigateur. Un vrai GCC compile sur Compiler Explorer.", build: "La boutique du héros avec des structs, des pointeurs et malloc.", note: "Ton code est envoyé à godbolt.org pour être compilé et exécuté. Seulement le code." },
     cpp: { why: "Moteurs de jeux et programmes qui filent.", runs: "Dans ton navigateur. Un vrai g++ compile sur Compiler Explorer.", build: "La boutique du héros avec des classes, des vecteurs et des exceptions.", note: "Ton code est envoyé à godbolt.org pour être compilé et exécuté. Seulement le code." },
-    rust: { why: 'La vitesse du C++ sans ses trous de mémoire.', runs: 'Tu installes Rust avec rustup et VS Code. Gratuit.', build: 'Un outil en terminal sûr et rapide.' },
+    rust: { why: 'La vitesse du C++ sans ses trous de mémoire.', runs: "Dans ton navigateur. Le vrai rustc compile sur Compiler Explorer.", build: "Un inventaire avec des structs, des lifetimes et des itérateurs.", note: "Ton code est envoyé à godbolt.org pour être compilé et exécuté. Seulement le code." },
   },
 };
 export default fr;

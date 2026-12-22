@@ -98,6 +98,8 @@ function render() {
 }
 
 function setupFilters() {
+  // every course runs in the browser now: hide the 'external app' filter and legend when nothing uses it
+  if (!LANGS.some((l) => l.track === 'app')) document.querySelectorAll<HTMLElement>('button[data-track="app"], .lg-app').forEach((x) => (x.hidden = true));
   document.querySelectorAll<HTMLButtonElement>('[data-track]').forEach((b) => {
     if (b.tagName !== 'BUTTON') return;
     b.addEventListener('click', () => {

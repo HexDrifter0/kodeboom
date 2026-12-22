@@ -36,9 +36,8 @@ describe('roadmap data', () => {
     }
     for (const l of planned.filter((x) => x.tier >= 7)) expect(byRound.get(l.round)!.length).toBe(1);
   });
-  it('both tracks exist', () => {
-    expect(LANGS.some((l) => l.track === 'browser')).toBe(true);
-    expect(LANGS.some((l) => l.track === 'app')).toBe(true);
+  it('every course is live in the browser (Rust was the last)', () => {
+    expect(LANGS.every((l) => l.track === 'browser' && l.status === 'live' && l.url)).toBe(true);
   });
 });
 
@@ -56,14 +55,14 @@ describe('filters', () => {
     expect(r.map((l) => l.id).sort()).toEqual(['htmlcss', 'rust']);
   });
   it('only live', () => {
-    expect(LANGS.filter((l) => visible(l, { ...all, onlyLive: true })).map((l) => l.id)).toEqual(['htmlcss', 'js', 'python', 'sql', 'lua', 'ts', 'php', 'git', 'go', 'java', 'csharp', 'kotlin', 'arduino', 'c', 'cpp']);
+    expect(LANGS.filter((l) => visible(l, { ...all, onlyLive: true })).map((l) => l.id)).toEqual(['htmlcss', 'js', 'python', 'sql', 'lua', 'ts', 'php', 'git', 'go', 'java', 'csharp', 'kotlin', 'arduino', 'c', 'cpp', 'rust']);
   });
   it('impossible combo is empty', () => {
     expect(LANGS.filter((l) => visible(l, { track: 'app', tiers: new Set([1]), onlyLive: false }))).toEqual([]);
   });
   it('status labels', () => {
     expect(statusLabel(LANGS.find((l) => l.id === 'js')!)).toBe('Disponible');
-    expect(statusLabel(LANGS.find((l) => l.id === 'rust')!)).toMatch(/^Ronda \d+$/);
+    expect(statusLabel(LANGS.find((l) => l.id === 'rust')!)).toBe('Disponible');
   });
 });
 
